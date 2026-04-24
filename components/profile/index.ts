@@ -1,0 +1,6 @@
+export { ProfileBadge, deriveInitials } from "./profile-badge"
+export { ProfileView } from "./profile-view"
+export { EditProfileModal } from "./edit-profile-modal"
+export { EditPersonAvatarModal } from "./edit-person-avatar-modal"
+export { TopBooksSection } from "./top-books-section"
+export { PeopleSection } from "./people-section"
